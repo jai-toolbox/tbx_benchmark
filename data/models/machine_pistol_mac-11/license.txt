@@ -1,0 +1,11 @@
+Model Information:
+* title:	Machine Pistol MAC-11
+* source:	https://sketchfab.com/3d-models/machine-pistol-mac-11-59b6839f305f44c5a9bc5c2762e7be93
+* author:	kutejnikov (https://sketchfab.com/kutejnikov)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Machine Pistol MAC-11" (https://sketchfab.com/3d-models/machine-pistol-mac-11-59b6839f305f44c5a9bc5c2762e7be93) by kutejnikov (https://sketchfab.com/kutejnikov) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

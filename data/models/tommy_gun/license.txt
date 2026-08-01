@@ -1,0 +1,11 @@
+Model Information:
+* title:	Tommy Gun
+* source:	https://sketchfab.com/3d-models/tommy-gun-d6325da40d794c0fa792169f72b6ec24
+* author:	erkamenescol (https://sketchfab.com/erkamenescol)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Tommy Gun" (https://sketchfab.com/3d-models/tommy-gun-d6325da40d794c0fa792169f72b6ec24) by erkamenescol (https://sketchfab.com/erkamenescol) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

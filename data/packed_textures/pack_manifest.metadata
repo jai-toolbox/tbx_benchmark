@@ -1,0 +1,215 @@
+Texture_Pack_Manifest.{
+    side_length_px = 4096,
+    records = .[
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/flat_cobble_moss_1_normal_opengl_2048.png",
+            size = 10269914,
+            content_hash = 824051416275054559,
+            modification_time_low = 9135043756702820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/flat_cobble_moss_1_base_color_2048.png",
+            size = 6364251,
+            content_hash = 10353038477132827231,
+            modification_time_low = 9135045752302820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/flat_cobble_moss_1_metallic_2048-flat_cobble_moss_1_roughness_2048.png",
+            size = 1840250,
+            content_hash = 4989642702632085395,
+            modification_time_low = 9135046748802820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/wetcobble_normal_opengl_2048.png",
+            size = 9480142,
+            content_hash = 3176048046563991230,
+            modification_time_low = 9135049740702820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/wetcobble_base_color_2048.png",
+            size = 8263130,
+            content_hash = 14201591067665772753,
+            modification_time_low = 9135052732902820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/wetcobble_metallic_2048-wetcobble_roughness_2048.png",
+            size = 3969602,
+            content_hash = 16241938761511836394,
+            modification_time_low = 9135054727902820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/chipped_stonework_normal_opengl_2048.png",
+            size = 9962417,
+            content_hash = 17644250413189240996,
+            modification_time_low = 9135057720002820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/chipped_stonework_base_color_2048.png",
+            size = 5680245,
+            content_hash = 5605533480128085160,
+            modification_time_low = 9135059715002820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/chipped_stonework_metallic_2048-chipped_stonework_roughness_2048.png",
+            size = 225655,
+            content_hash = 8351260121584857878,
+            modification_time_low = 9135060712002820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/variable_blocks_vegetation_normal_opengl_2048.png",
+            size = 9498324,
+            content_hash = 3077040063846393997,
+            modification_time_low = 9135064701002820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/variable_blocks_vegetation_base_color_2048.png",
+            size = 5917090,
+            content_hash = 9561334044132671868,
+            modification_time_low = 9135066696102820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/variable_blocks_vegetation_metallic_2048-variable_blocks_vegetation_roughness_2048.png",
+            size = 2074338,
+            content_hash = 3392895581006027268,
+            modification_time_low = 9135067692902820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/saloon_wood_floor_normal_opengl_2048.png",
+            size = 7748294,
+            content_hash = 16922803044061023393,
+            modification_time_low = 9135070685402820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/saloon_wood_floor_base_color_2048.png",
+            size = 8360392,
+            content_hash = 16523293445207555949,
+            modification_time_low = 9135084647202820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/saloon_wood_floor_metallic_2048-saloon_wood_floor_roughness_2048.png",
+            size = 4835865,
+            content_hash = 5774654241676178304,
+            modification_time_low = 9135086641702820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/agedplanks_1_normal_2048.png",
+            size = 5189265,
+            content_hash = 15542865820297226187,
+            modification_time_low = 9135088637202820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/agedplanks_1_base_color_2048.png",
+            size = 8250877,
+            content_hash = 14443255504313819185,
+            modification_time_low = 9135091628802820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/agedplanks_1_roughness_2048.png",
+            size = 4981554,
+            content_hash = 7575948837155190735,
+            modification_time_low = 9135093624602820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/blocky_cliff_normal_opengl_2048.png",
+            size = 9766175,
+            content_hash = 8470496324239484742,
+            modification_time_low = 9135096616002820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/blocky_cliff_base_color_2048.png",
+            size = 7526651,
+            content_hash = 5167418529989725697,
+            modification_time_low = 9135099607902820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/blocky_cliff_metallic_2048-blocky_cliff_roughness_2048.png",
+            size = 2150938,
+            content_hash = 11995888563574970819,
+            modification_time_low = 9135101602402820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/pirate_gold_normal_opengl_2048.png",
+            size = 6331465,
+            content_hash = 17457768610453122428,
+            modification_time_low = 9135103596702820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/pirate_gold_base_color_2048.png",
+            size = 5789637,
+            content_hash = 13644474280665305801,
+            modification_time_low = 9135106589202820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/pirate_gold_metallic_2048-pirate_gold_roughness_2048.png",
+            size = 5016443,
+            content_hash = 2488752242815590777,
+            modification_time_low = 9135108583702820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/ornate_celtic_gold_normal_opengl_2048.png",
+            size = 6446330,
+            content_hash = 1768283110156004790,
+            modification_time_low = 9135110578202820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/ornate_celtic_gold_base_color_2048.png",
+            size = 6251441,
+            content_hash = 16164243418256470039,
+            modification_time_low = 9135113570402820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/ornate_celtic_gold_metallic_2048-ornate_celtic_gold_roughness_2048.png",
+            size = 4934769,
+            content_hash = 14489401776229551787,
+            modification_time_low = 9135115565402820608,
+            modification_time_high = 97512
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/ornate_celtic_gold_base_color_2k.png",
+            size = 6003197,
+            content_hash = 18195062361396361565,
+            modification_time_low = 12793443476285469184,
+            modification_time_high = 97451
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/ornate_celtic_gold_normal_opengl_2k.png",
+            size = 6399656,
+            content_hash = 824104081526902271,
+            modification_time_low = 12793441481285469184,
+            modification_time_high = 97451
+        },
+        Texture_File_Record.{
+            path = "C:/Users/ccn/projects/frag-z-organization/client_server_pair/client/data/maps/under_and_over/ornate_celtic_gold_metallic_2k-ornate_celtic_gold_roughness_2k.png",
+            size = 4934769,
+            content_hash = 14489401776229551787,
+            modification_time_low = 12793445472285469184,
+            modification_time_high = 97451
+        }
+    ]
+}

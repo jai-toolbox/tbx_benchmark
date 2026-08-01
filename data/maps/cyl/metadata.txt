@@ -1,0 +1,1 @@
+Map_Metadata.{ player_count_known = true, designed_min_players = 2, designed_max_players = 6 }
